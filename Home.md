@@ -17,24 +17,29 @@ The UI saves a history of several runs (configurable), allows command line param
 * forcing execution of disabled tests
 * shuffling tests
 
-The project runs on both Windows and Linux (under Mono). Here are some [ScreenShots].
+The project runs on both Windows and Linux (under Mono). Here are some [Screen Shots](Screenshots).
 
 ## Installation 
 * Download the ZIP
 * Open it somewhere other than "Program Files"
+
 If you insist on "Program Files", then you will need to run this with Administrative rights. 
 
 ## Version History 
-See [VersionHistory]
+See [Version History](Version-History)
 
 ## FAQ
+
 ### Why isn't this a plug-in for my favorite IDE 
 I didn't want to bother writing several plug-in's. Actually I didn't even want to write one. I find that a standalone app that I run constantly as I code is very convenient, and I am not limited to VS 2005/2008/2010, Eclipse, etc.
+
 ### So how do you recommend I use this 
-  # Fire up your IDE
-  # Run the app (called "Guitar" - you can work out the acronym)
-  # In app main dialog select your test executable
-  # Press "Go" whenever your tests/code compile (TDDers, note the order ;-) )
+
+  * Fire up your IDE
+  * Run the app (called "Guitar" - you can work out the acronym)
+  * In app main dialog select your test executable
+  * Press "Go" whenever your tests/code compile (TDDers, note the order ;-) )
+
 Note 1: the test executable should (of course) be a google test executable. The application parses google test stdout.
 
 Note 2:The application remembers the last executable run between sessions.
